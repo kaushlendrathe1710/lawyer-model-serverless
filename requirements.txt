@@ -1,0 +1,8 @@
+runpod
+transformers>=4.40
+peft>=0.11.1
+torch
+accelerate
+bitsandbytes
+sentencepiece
+safetensors
